@@ -6,7 +6,7 @@
 - Copy svn repository, [handly link for the next steps](https://developer.wordpress.org/plugins/wordpress-org/how-to-use-subversion/)
 - Put github `master` into svn `trunk`
 - Run `composer update`
-- Remove `.git`, `.gitignore` and `assests`
+- Remove `.git`, `.gitignore`, `composer.json` and `assests`
 - Copy `trunk` into `tags/{version number}`
 - Upload changes to svn
  
