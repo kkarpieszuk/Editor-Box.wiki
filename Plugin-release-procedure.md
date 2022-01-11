@@ -3,7 +3,7 @@
 - Update release date in changelog in `readme.txt`
 - Push changes to `master`
 - Tag new version on github
-- Copy svn repository, [handly link for the next steps](https://developer.wordpress.org/plugins/wordpress-org/how-to-use-subversion/)
+- Copy svn repository, [handy link for the next steps](https://developer.wordpress.org/plugins/wordpress-org/how-to-use-subversion/)
 - Put github `master` into svn `trunk`
 - Run `composer update`
 - Remove `.git`, `.gitignore`, `composer.json` and `assests`
